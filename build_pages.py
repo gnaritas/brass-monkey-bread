@@ -566,6 +566,22 @@ page("/404", f"Page Not Found — {NAME}, Philadelphia",
      "bagels, tomato pie and the Philadelphia opening-soon story.",
      nf_body, [])
 
+# ---------------- THANKS ----------------
+th_body = f"""
+<section class="bandtop">
+  <div class="wrap">
+    <p class="lab mono">Received</p>
+    <h1>You&rsquo;re on the list.</h1>
+    <p class="lede">Your message is on its way to the shop. When the opening day on 20th Street is
+    set, this list hears it first — and the pop-up table nearest you always posts there too.</p>
+    {cta_row([("Back to the front page", "/", True), ("See the planned menu", "/menu", False)])}
+  </div>
+</section>
+"""
+page("/thanks", f"Message Received — {NAME}, Philadelphia",
+     f"Your message reached {NAME} in Philadelphia — opening-day news for the Point Breeze bakery comes to this list first.",
+     th_body, [LD_BAKERY])
+
 # ---------------- sitemap / robots ----------------
 pages = ["", "/menu", "/sourdough-breads", "/bagels-and-tomato-pie", "/opening-soon", "/contact", "/privacy"]
 urls = "\n".join(f"<url><loc>{ORIGIN}{p if p else '/'}</loc><lastmod>2026-11-26</lastmod></url>" for p in pages)
