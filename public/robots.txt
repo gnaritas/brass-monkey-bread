@@ -1,0 +1,5 @@
+# Host: brass-monkey-bread-demo.up.railway.app
+User-agent: *
+Allow: /
+
+Sitemap: https://brass-monkey-bread-demo.up.railway.app/sitemap.xml
